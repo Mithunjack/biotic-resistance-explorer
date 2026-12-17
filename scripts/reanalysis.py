@@ -10,7 +10,7 @@ import math
 
 
 def spearman_interval(rs, n):
-    """Approximate 95% confidence interval (Fisher z, Fieller's 1.06 factor)."""
+    """Approximate 95% confidence interval (Fisher z, with the 1.06 factor of Fieller et al. 1957)."""
     z = math.atanh(rs)
     half = 1.96 * math.sqrt(1.06 / (n - 3))
     return math.tanh(z - half), math.tanh(z + half)

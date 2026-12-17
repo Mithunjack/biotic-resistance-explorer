@@ -99,7 +99,7 @@ export const chartInfo: Record<PaperId, { title: string; draw: () => SVGElement;
     title: "Native species make no visible difference, human activity does",
     draw: leprieur,
     facts: charts.leprieur2008.facts,
-    note: "Each value is corrected for the other groups of influences. The line around the native value is an approximate 95% interval calculated for this page.",
+    note: "Each value is corrected for the other groups of influences. The line around the native value is an approximate 95% interval, calculated for this page with the method of Fieller et al. (1957).",
   },
   gu2014: {
     title: "Tilapia grow less with each added species",

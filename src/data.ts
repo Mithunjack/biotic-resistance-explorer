@@ -2,6 +2,7 @@ import differencesJson from "../data/differences.json";
 import fernandes from "../data/papers/fernandes2013.json";
 import gu from "../data/papers/gu2014.json";
 import leprieur from "../data/papers/leprieur2008.json";
+import referencesJson from "../data/references.json";
 import ruleJson from "../data/scoring_rule.json";
 import studyMapJson from "../data/study_map.json";
 import type { Citation, Difference, Fact, Paper, ScoringRule, StudyPoint } from "./types";
@@ -10,6 +11,8 @@ import type { Citation, Difference, Fact, Paper, ScoringRule, StudyPoint } from 
 export const papers = [leprieur, gu, fernandes] as Paper[];
 export const scoringRule = ruleJson as ScoringRule;
 export const differences = differencesJson as Difference[];
+/** Works cited besides the papers that are quoted. */
+export const otherReferences = referencesJson;
 export const studyPoints = studyMapJson as StudyPoint[];
 
 /** A fact together with the paper it came from. */
