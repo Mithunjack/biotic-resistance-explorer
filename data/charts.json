@@ -1,0 +1,77 @@
+{
+  "leprieur2008": {
+    "facts": [
+      "leprieur2008/evidence/Main result",
+      "leprieur2008/evidence/Compared with human activity"
+    ],
+    "native": -0.034,
+    "human": [
+      {
+        "name": "Wealth (GDP)",
+        "value": 0.55
+      },
+      {
+        "name": "Urban area",
+        "value": 0.556
+      },
+      {
+        "name": "Population density",
+        "value": 0.306
+      }
+    ]
+  },
+  "gu2014": {
+    "facts": [
+      "gu2014/evidence/Tank growth by species number"
+    ],
+    "growth": [
+      {
+        "species": 1,
+        "mean": 1.98,
+        "sd": 0.11
+      },
+      {
+        "species": 2,
+        "mean": 1.02,
+        "sd": 0.27
+      },
+      {
+        "species": 3,
+        "mean": 0.89,
+        "sd": 0.19
+      },
+      {
+        "species": 4,
+        "mean": 0.64,
+        "sd": 0.09
+      },
+      {
+        "species": 5,
+        "mean": 0.38,
+        "sd": 0.05
+      }
+    ]
+  },
+  "fernandes2013": {
+    "facts": [
+      "fernandes2013/evidence/Near-total absence",
+      "fernandes2013/evidence/The one exception",
+      "fernandes2013/evidence/Patches without dominance"
+    ],
+    "dominated": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    "others": {
+      "patches": 8,
+      "lowest": 3,
+      "highest": 5
+    }
+  }
+}

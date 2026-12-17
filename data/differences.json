@@ -1,0 +1,134 @@
+[
+  {
+    "id": "invasion-stage",
+    "kind": "meaning",
+    "title": "What \"resisting an invasion\" means",
+    "values": {
+      "leprieur2008": "Keeping new species from settling",
+      "gu2014": "Holding back a species that has already settled",
+      "fernandes2013": "Keeping a settled species from becoming dominant"
+    },
+    "why": "A community could fail at the first and still succeed at the second. Better measurements would not make these the same question, so Leprieur's \"no\" and Gu's \"yes\" can both be right. The Hi Knowledge experts also treat invader numbers and invader biomass as separate sub-hypotheses.",
+    "facts": [
+      "leprieur2008/hypothesis/Invasion stage",
+      "gu2014/hypothesis/Invasion stage",
+      "fernandes2013/operationalization/Invasion success"
+    ]
+  },
+  {
+    "id": "direction",
+    "kind": "meaning",
+    "title": "Which way the cause runs",
+    "values": {
+      "leprieur2008": "Native species affect invaders",
+      "gu2014": "Native species affect the invader",
+      "fernandes2013": "Either direction is possible"
+    },
+    "why": "Biotic resistance says that natives hold back the invader. Fernandes sees the pattern this predicts, but an invader that crowds out natives would leave the same pattern. That is a different claim about the world, not a different way of measuring.",
+    "facts": [
+      "leprieur2008/hypothesis/Expected pattern",
+      "gu2014/hypothesis/Expected pattern",
+      "fernandes2013/evidence/Authors' conclusion"
+    ]
+  },
+  {
+    "id": "role",
+    "kind": "meaning",
+    "title": "The role the hypothesis plays in the study",
+    "values": {
+      "leprieur2008": "One of three rival explanations, tested directly",
+      "gu2014": "The main idea, tested directly",
+      "fernandes2013": "A possible explanation, raised after the result"
+    },
+    "why": "Leprieur and Gu set out to test biotic resistance. Fernandes set out to test whether the invader goes together with fewer natives. Reading that study as a direct test would ask more of it than its authors claim.",
+    "facts": [
+      "leprieur2008/hypothesis/Claim tested",
+      "gu2014/hypothesis/Claim tested",
+      "fernandes2013/hypothesis/Role of biotic resistance"
+    ]
+  },
+  {
+    "id": "native-diversity",
+    "kind": "measurement",
+    "title": "How native diversity is counted",
+    "values": {
+      "leprieur2008": "Native fish species per river basin",
+      "gu2014": "All fish species caught per survey, or placed in each tank",
+      "fernandes2013": "Native plant types in a square metre, plus Shannon diversity"
+    },
+    "why": "All three try to capture how diverse the resident community is. The yardstick changes but the idea does not. One detail matters: in Gu's tanks the count includes the invader itself.",
+    "facts": [
+      "leprieur2008/operationalization/Native diversity",
+      "gu2014/operationalization/Diversity in the field",
+      "gu2014/operationalization/Diversity in the tanks",
+      "fernandes2013/operationalization/Native diversity"
+    ]
+  },
+  {
+    "id": "invader-amount",
+    "kind": "measurement",
+    "title": "How the performance of a settled invader is measured",
+    "values": {
+      "leprieur2008": "Not measured",
+      "gu2014": "Share of the catch, total weight and growth",
+      "fernandes2013": "Dominant in the patch, or not"
+    },
+    "why": "Gu uses three measures for one question: how well is tilapia doing? They agree in direction, though total weight fits less closely than share of the catch. Fernandes uses a yes or no grouping, which is coarser.",
+    "facts": [
+      "gu2014/operationalization/Invasion success in the field",
+      "gu2014/operationalization/Invasion success in the tanks",
+      "fernandes2013/operationalization/Invasion success"
+    ]
+  },
+  {
+    "id": "statistics",
+    "kind": "measurement",
+    "title": "Which statistical test is used",
+    "values": {
+      "leprieur2008": "Rank correlation, after removing other influences",
+      "gu2014": "Linear regression and ANOVA",
+      "fernandes2013": "Paired t-tests"
+    },
+    "why": "Each test suits its data, and all of them look for the same thing: whether more native diversity goes with less invasion. Only Leprieur removes the effect of other influences statistically.",
+    "facts": [
+      "leprieur2008/operationalization/Statistical test",
+      "gu2014/operationalization/Statistical test",
+      "fernandes2013/operationalization/Statistical test"
+    ]
+  },
+  {
+    "id": "scale",
+    "kind": "context",
+    "title": "How large an area is studied",
+    "values": {
+      "leprieur2008": "Whole river basins",
+      "gu2014": "River sites and 150-litre tanks",
+      "fernandes2013": "Patches of about 2 to 20 square metres"
+    },
+    "why": "The question stays the same, but the answer may not. Species compete where they meet, so resistance may show up in a small patch and vanish across a whole basin. Scale and invasion stage also differ together here, so three studies cannot show which one explains the disagreement.",
+    "facts": [
+      "leprieur2008/context/Ecosystem and scale",
+      "leprieur2008/caveats/Scale",
+      "gu2014/context/Ecosystem and scale",
+      "gu2014/context/Tank conditions",
+      "fernandes2013/context/Ecosystem and scale"
+    ]
+  },
+  {
+    "id": "design",
+    "kind": "context",
+    "title": "Whether conditions were controlled",
+    "values": {
+      "leprieur2008": "Observed only, with statistical controls",
+      "gu2014": "Observed in rivers and controlled in tanks",
+      "fernandes2013": "Observed only"
+    },
+    "why": "Only Gu changes species number on purpose, which gives the strongest basis for a causal claim. The other two observe what is already there.",
+    "facts": [
+      "leprieur2008/context/Study type",
+      "leprieur2008/context/Factors controlled for",
+      "gu2014/context/Study type",
+      "fernandes2013/context/Study type"
+    ]
+  }
+]

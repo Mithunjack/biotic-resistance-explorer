@@ -1,0 +1,43 @@
+{
+  "id": "jeschke2012",
+  "citation": {
+    "authors": "Jeschke JM, Gómez Aparicio L, Haider S, Heger T, Lortie CJ, Pyšek P, Strayer DL",
+    "year": 2012,
+    "title": "Support for major hypotheses in invasion biology is uneven and declining",
+    "journal": "NeoBiota 14: 1-20",
+    "doi": "10.3897/neobiota.14.3435",
+    "licence": "CC BY",
+    "link": "https://doi.org/10.3897/neobiota.14.3435",
+    "link_kind": "doi"
+  },
+  "rules": [
+    {
+      "label": "Supports",
+      "text": "A statistically supported negative relationship between native richness and invader success.",
+      "quote": "negative relationship between establishment success of exotics and native species richness would support this sub-hypothesis",
+      "page": 6,
+      "location": "Methods"
+    },
+    {
+      "label": "Contradicts",
+      "text": "A positive relationship, or no relationship in a study large enough to detect one.",
+      "quote": "not detecting any relationship (with sufficient sample size to detect one) between establishment success of exotics and native species richness would question the sub-hypothesis",
+      "page": 6,
+      "location": "Methods"
+    },
+    {
+      "label": "Neutral",
+      "text": "Inconsistent relationships, or a clear negative one without statistical support.",
+      "quote": "a study showing inconsistent relationships, e.g. for different experimental setups, would be undecided about this sub-hypothesis",
+      "page": 6,
+      "location": "Methods"
+    },
+    {
+      "label": "Why measures matter",
+      "text": "Biodiversity and resistance can be defined and measured in different ways, which creates sub-hypotheses.",
+      "quote": "because biodiversity and resistance can be defined and measured in different ways",
+      "page": 5,
+      "location": "Methods"
+    }
+  ]
+}
