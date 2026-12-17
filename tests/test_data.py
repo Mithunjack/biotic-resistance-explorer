@@ -26,6 +26,7 @@ DIFFERENCES = load("differences.json")
 STUDY_MAP = load("study_map.json")
 RULE = load("scoring_rule.json")
 FACTS = {f"{p['id']}/{part}/{fact['label']}": fact for p in PAPERS for part in PARTS for fact in p[part]}
+SOURCED = set(FACTS) | {f"{RULE['id']}/rules/{fact['label']}" for fact in RULE["rules"]}
 
 
 class Data(unittest.TestCase):
@@ -67,7 +68,7 @@ class Data(unittest.TestCase):
                 self.assertIn(difference["kind"], ("meaning", "measurement", "context"))
                 self.assertEqual(set(difference["values"]), {p["id"] for p in PAPERS})
                 self.assertTrue(difference["facts"])
-                self.assertLessEqual(set(difference["facts"]), set(FACTS))
+                self.assertLessEqual(set(difference["facts"]), SOURCED)
 
     def test_study_map_is_complete_and_sourced(self):
         self.assertEqual({point["paper"] for point in STUDY_MAP}, {p["id"] for p in PAPERS})

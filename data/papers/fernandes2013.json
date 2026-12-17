@@ -148,6 +148,13 @@
       "quote": "does not allow concluding whether an invasive species success causes negative impacts on native assemblages or is the result of lower biotic resistance",
       "page": null,
       "location": "Discussion"
+    },
+    {
+      "label": "What the authors think is more likely",
+      "text": "They infer that the strong growth of the grass may be the main reason for the difference, and name biotic resistance as an alternative.",
+      "quote": "we infer that the elevated biomass production by this grass might be the primary reason for alterations in invaded environments",
+      "page": null,
+      "location": "Abstract"
     }
   ],
   "caveats": [
@@ -161,7 +168,7 @@
   ],
   "verdict": {
     "ours": "neutral",
-    "reason": "The negative pattern is clear, but it fits both biotic resistance and harm caused by the invader. The authors say their design cannot separate the two.",
+    "reason": "The negative pattern is clear and statistically significant, so the experts' rule read literally would count it as support. It is marked neutral because the pattern also fits harm caused by the invader, which the authors think is more likely, and their design cannot separate the two. The experts also label it undecided.",
     "hi_knowledge": "Undecided"
   }
 }

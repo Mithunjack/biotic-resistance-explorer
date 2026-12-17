@@ -8,11 +8,12 @@
       "gu2014": "Holding back a species that has already settled",
       "fernandes2013": "Keeping a settled species from becoming dominant"
     },
-    "why": "A community could fail at the first and still succeed at the second. Better measurements would not make these the same question, so Leprieur's \"no\" and Gu's \"yes\" can both be right. The Hi Knowledge experts also treat invader numbers and invader biomass as separate sub-hypotheses.",
+    "why": "A community could fail at the first and still succeed at the second. Better measurements would not make these the same question, so Leprieur's \"no\" and Gu's \"yes\" can both be right. Jeschke et al. (2012) also treat the number of foreign species and their biomass as separate sub-hypotheses.",
     "facts": [
       "leprieur2008/hypothesis/Invasion stage",
       "gu2014/hypothesis/Invasion stage",
-      "fernandes2013/operationalization/Invasion success"
+      "fernandes2013/operationalization/Invasion success",
+      "jeschke2012/rules/Separate sub-hypotheses"
     ]
   },
   {
@@ -24,11 +25,12 @@
       "gu2014": "Native species affect the invader",
       "fernandes2013": "Either direction is possible"
     },
-    "why": "Biotic resistance says that natives hold back the invader. Fernandes sees the pattern this predicts, but an invader that crowds out natives would leave the same pattern. That is a different claim about the world, not a different way of measuring.",
+    "why": "Biotic resistance says that natives hold back the invader. Fernandes sees the pattern this predicts, but an invader that crowds out natives would leave the same pattern, and the authors think this is more likely. That is a different claim about the world, not a different way of measuring.",
     "facts": [
       "leprieur2008/hypothesis/Expected pattern",
       "gu2014/hypothesis/Expected pattern",
-      "fernandes2013/evidence/Authors' conclusion"
+      "fernandes2013/evidence/Authors' conclusion",
+      "fernandes2013/evidence/What the authors think is more likely"
     ]
   },
   {
