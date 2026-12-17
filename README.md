@@ -36,7 +36,7 @@ The studies also differ in scale, so three studies cannot show whether stage or 
 1. **Hypothesis.** Biotic resistance was chosen from the [Hi Knowledge invasion biology network](https://v2020.hi-knowledge.org/invasion-biology/). In its expert-annotated sheet, the freshwater entries are evenly split between supported and questioned.
 2. **Studies.** Three freshwater studies were chosen from that sheet. They have different expert labels, are openly licensed, and differ in organism, scale and design.
 3. **Extraction.** For each study, statements were recorded under hypothesis, operationalization, context and evidence. Each has a plain summary, an exact quote, and a location.
-4. **Checking.** A script confirms that each quote appears in the paper, on the cited page where the source has pages. It checks the quotes, not whether the summaries interpret them well.
+4. **Checking.** A script confirms that each quote appears in the paper with the same numbers and signs, on the cited page where the source has pages. It checks the quotes, not whether the summaries interpret them well.
 5. **Verdicts.** These follow the published rule of Jeschke et al. (2012, p. 6). Under it, finding no relationship counts against the hypothesis if the sample was large enough to detect one.
 6. **Differences.** One question sorts them: if a study borrowed another study's method, would it still ask the same question? If yes, the difference is in measurement. If no, it is in meaning. If only the place or setup changes, it is in context. This step is a judgement.
 
@@ -48,12 +48,13 @@ The studies also differ in scale, so three studies cannot show whether stage or 
 |---|---|
 | `data/papers/` | Extracted statements, one file per study |
 | `data/charts.json` | Numbers behind the charts, tested against the quotes |
+| `data/study_map.json` | Where each result sits by stage and scale |
 | `data/differences.json` | The sorted differences, with references to the statements |
 | `data/scoring_rule.json` | The experts' rule for verdicts |
 | `scripts/check_quotes.py` | Checks every quote against the papers |
 | `scripts/reanalysis.py` | Two small calculations behind the reading of the papers |
 | `src/` | The application, in TypeScript without a framework |
-| `tests/` | Tests for the data and the quote checker |
+| `tests/` | Tests for the data, the quote checker and the application in a browser |
 
 ## Run it yourself
 
@@ -64,7 +65,14 @@ npm install
 npm run dev
 ```
 
-The tests and the quote checker need Python 3.12 or newer.
+The browser tests need Google Chrome.
+
+```
+npm run build
+npm test
+```
+
+The data tests and the quote checker need Python 3.12 or newer.
 
 ```
 pip install -r requirements.txt
@@ -81,6 +89,10 @@ The papers are not included here. To run the quote checker, download them from t
 - Gu DE, Luo D, Xu M, Ma GM, Mu XD, Luo JR, Hu YC (2014). Species diversity defends against the invasion of Nile tilapia (*Oreochromis niloticus*). *Knowledge and Management of Aquatic Ecosystems* 414: 07. https://doi.org/10.1051/kmae/2014018
 - Fernandes LFG, Teixeira MC, Thomaz SM (2013). Diversity and biomass of native macrophytes are negatively related to dominance of an invasive Poaceae in Brazilian sub-tropical streams. *Acta Limnologica Brasiliensia* 25(2). https://doi.org/10.1590/S2179-975X2013000200011
 - Jeschke JM, Gómez Aparicio L, Haider S, Heger T, Lortie CJ, Pyšek P, Strayer DL (2012). Support for major hypotheses in invasion biology is uneven and declining. *NeoBiota* 14: 1-20. https://doi.org/10.3897/neobiota.14.3435
+
+## Licence
+
+The code is under the [MIT licence](LICENSE). The original text and data are under [CC BY 4.0](LICENSE-DATA.md). The quotes keep the licences of their papers. To cite this work, see `CITATION.cff`.
 
 ## AI-assisted tools
 
