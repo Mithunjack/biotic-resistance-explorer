@@ -8,6 +8,9 @@ function toHash(ref: string) {
   return `#source=${encodeURIComponent(ref)}`;
 }
 
+/** Marks the history entry a closed panel leaves behind, so the next one can reuse it. */
+const SPARE = "closed source panel";
+
 function show(ref: string) {
   const sourced = getFact(ref);
   const { fact, sourceName, citation } = sourced;
@@ -33,19 +36,36 @@ function show(ref: string) {
   if (!panel.open) panel.showModal();
 }
 
-function readHash() {
-  const match = location.hash.match(/^#source=(.+)$/);
-  if (!match) {
-    if (panel.open) panel.close();
-    return;
-  }
-  let ref = "";
+function showOutdatedLink() {
+  panel.replaceChildren(
+    h("div", { class: "panel-head" },
+      h("p", {}, "Source not found"),
+      h("button", { type: "button", click: () => panel.close() }, "Close")),
+    h("h2", { id: "source-title" }, "This source link is out of date"),
+    h("p", {}, "The statement may have been renamed. Close this panel and select it on the page instead."));
+  if (!panel.open) panel.showModal();
+}
+
+/** The fact named in the address: null if there is none, "" if it is unreadable. */
+function refInAddress(): string | null {
+  const match = location.hash.match(/^#source=(.*)$/);
+  if (!match) return null;
   try {
-    ref = decodeURIComponent(match[1]);
+    return decodeURIComponent(match[1]);
   } catch {
-    return;   // a damaged link: show the page without a panel
+    return "";
   }
-  if (findFact(ref)) show(ref);
+}
+
+function readAddress() {
+  const ref = refInAddress();
+  if (ref === null) {
+    if (panel.open) panel.close();
+  } else if (findFact(ref)) {
+    show(ref);
+  } else {
+    showOutdatedLink();
+  }
 }
 
 export function setUpSourcePanel() {
@@ -55,11 +75,11 @@ export function setUpSourcePanel() {
   });
   panel.addEventListener("close", () => {
     if (!panel.open && location.hash.startsWith("#source=")) {
-      history.replaceState(null, "", location.pathname + location.search);
+      history.replaceState(SPARE, "", location.pathname + location.search);
     }
   });
-  window.addEventListener("hashchange", readHash);
-  readHash();
+  window.addEventListener("hashchange", readAddress);
+  readAddress();
 }
 
 /** Open at once on a normal click. Ctrl-click and similar still open a new tab. */
@@ -68,7 +88,9 @@ function openOnClick(ref: string) {
     const { ctrlKey, metaKey, shiftKey, altKey } = event as MouseEvent;
     if (ctrlKey || metaKey || shiftKey || altKey) return;
     event.preventDefault();
-    history.replaceState(null, "", toHash(ref));
+    // A new history entry lets the Back button close the panel.
+    if (history.state === SPARE) history.replaceState(null, "", toHash(ref));
+    else history.pushState(null, "", toHash(ref));
     show(ref);
   };
 }
