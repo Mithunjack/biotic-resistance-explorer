@@ -1,0 +1,16 @@
+# Copyrighted papers and private files never belong in this repository
+*.pdf
+*.tex
+papers/
+.claude/
+
+# Python
+.venv/
+__pycache__/
+
+# System
+.DS_Store
+
+# Node
+node_modules/
+dist/
