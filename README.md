@@ -12,7 +12,7 @@ This application puts the three studies side by side to show why. They measure d
 
 Leprieur et al. contradict the hypothesis and Gu et al. support it, but both can be right, because they ask about different moments of an invasion. Leprieur et al. count how many foreign fish species have settled in a river basin. Gu et al. take a fish that has already settled, the Nile tilapia, and ask how well it does when more species live around it.
 
-Fernandes et al. find few or no native plants where an invasive grass dominates. That fits the hypothesis, but it would look the same if the grass had pushed the natives out. The authors say their design cannot separate the two.
+Fernandes et al. find few or no native plants where an invasive grass dominates. That fits the hypothesis, but it would look the same if the grass had pushed the natives out. The authors think the second is more likely, but say their design cannot separate the two.
 
 There is a catch. The only study about settling in is also the only one that looks at whole river basins. With three studies there is no way to tell whether the stage of the invasion or the size of the area explains the disagreement.
 
@@ -48,13 +48,13 @@ The last comparison sorts eight differences between the studies into meaning, me
 
 ## Methodology
 
-The hypothesis and the studies come from the [Hi Knowledge invasion biology network](https://v2020.hi-knowledge.org/invasion-biology/), where experts have labelled studies as supporting, questioning or undecided about each hypothesis. For biotic resistance, as many freshwater entries support it as question it. The three studies were picked because their labels differ, they are openly licensed, and they cover different organisms, scales and designs.
+The hypothesis and the studies come from the [Hi Knowledge invasion biology network](https://v2020.hi-knowledge.org/invasion-biology/), where experts have labelled studies as supporting, questioning or undecided about each hypothesis. For biotic resistance, as many freshwater entries support it as question it (eight each). The three studies were picked because their labels differ, they are free to read, and they cover different organisms, scales and designs.
 
-Each study was broken down into statements under hypothesis, operationalization, context and evidence. A statement has a short summary, an exact quote and a location. `scripts/check_quotes.py` looks up every quote in the paper, including its numbers and signs, and checks the page number. Fernandes et al. was read as a web page, so it has section names instead of pages. The script cannot tell whether a summary reads its quote correctly. That has to be checked by a person.
+Each study was broken down into statements under hypothesis, operationalization, context and evidence. A statement has a short summary, an exact quote and a location. `scripts/check_quotes.py` looks up every quote in the paper, including its numbers and signs, and checks the page number. Fernandes et al. was read as a web page, so it has section names instead of pages. The script cannot tell whether a summary reads its quote correctly, so Claude Code also compared each summary with the surrounding text in the paper.
 
-The verdicts use the rule published by Jeschke et al. (2012, p. 6). Under this rule, a study that finds no relationship counts against the hypothesis if its sample was large enough to detect one. This is why Leprieur et al. is marked "contradicts" and not "neutral". All three verdicts agree with the Hi Knowledge labels.
+The verdicts start from the rule published by Jeschke et al. (2012, p. 6). Under this rule, a study that finds no relationship counts against the hypothesis if its sample was large enough to detect one. This is why Leprieur et al. is marked "contradicts" and not "neutral". Fernandes et al. is an exception. Its negative result is significant, so the rule read literally would count it as support. It is marked "neutral" because the same pattern could be harm done by the invader. All three verdicts agree with the Hi Knowledge labels.
 
-To separate measurement from meaning, I used one question: if a study borrowed another study's method, would it still be asking the same thing? If it would, the difference is one of measurement. If it would not, the studies mean different things. Differences in place or setup are listed as context. This sorting is a judgement, and someone else might place a few of them differently.
+One question separates measurement from meaning: if a study borrowed another study's method, would it still be asking the same thing? If it would, the difference is one of measurement. If it would not, the studies mean different things. Differences in place or setup are listed as context. This sorting is a judgement, and someone else might place a few of them differently.
 
 One problem turned up in Gu et al. The text lists the species numbers of the five sites in an order that does not match their own Figure 3. Reading the list backwards gives almost the R2 they report (0.991 against 0.988), while the printed order gives a trend in the wrong direction. The calculation is in `scripts/reanalysis.py`. It does not change their conclusion.
 
@@ -80,7 +80,7 @@ python scripts/check_quotes.py path/to/papers
 
 The papers are not in this repository. For the quote checker, download them from the links below and save them as `leprieur2008.pdf`, `gu2014.pdf`, `jeschke2012.pdf` and `fernandes2013.html` (the saved web page).
 
-The application is in `src/`, written in TypeScript without a framework. The other files in `data/` hold the chart numbers, the grid, the differences and the verdict rule. GitHub runs the tests on each push and publishes the site only if they pass.
+The application is in `src/`, written in TypeScript without a framework. The other files in `data/` hold the chart numbers, the grid, the differences, the verdict rule and further references. GitHub runs the tests on each push and publishes the site only if they pass.
 
 ## References
 
@@ -88,12 +88,16 @@ The application is in `src/`, written in TypeScript without a framework. The oth
 - Gu DE, Luo D, Xu M, Ma GM, Mu XD, Luo JR, Hu YC (2014). Species diversity defends against the invasion of Nile tilapia (*Oreochromis niloticus*). *Knowledge and Management of Aquatic Ecosystems* 414: 07. https://doi.org/10.1051/kmae/2014018
 - Fernandes LFG, Teixeira MC, Thomaz SM (2013). Diversity and biomass of native macrophytes are negatively related to dominance of an invasive Poaceae in Brazilian sub-tropical streams. *Acta Limnologica Brasiliensia* 25(2). https://doi.org/10.1590/S2179-975X2013000200011
 - Jeschke JM, Gómez Aparicio L, Haider S, Heger T, Lortie CJ, Pyšek P, Strayer DL (2012). Support for major hypotheses in invasion biology is uneven and declining. *NeoBiota* 14: 1-20. https://doi.org/10.3897/neobiota.14.3435
+- Hi Knowledge, version 3.0 (2024). The hypothesis network and expert labels used here are from the 2020 version. https://v2020.hi-knowledge.org/invasion-biology/
+- Enders M, Havemann F, Ruland F, et al. (2020). A conceptual map of invasion biology: Integrating hypotheses into a consensus network. Global Ecology and Biogeography 29(6): 978-991. https://doi.org/10.1111/geb.13082
+- Jeschke JM, Heger T (eds) (2018). Invasion Biology: Hypotheses and Evidence. CABI, Wallingford. https://doi.org/10.1079/9781780647647.0000
+- Fieller EC, Hartley HO, Pearson ES (1957). Tests for rank correlation coefficients. I. Biometrika 44(3-4): 470-481. Used for the interval in the Leprieur chart. https://doi.org/10.1093/biomet/44.3-4.470
 
 ## AI-assisted tools
 
-I made this together with Claude Code (Anthropic). It helped me find and compare candidate studies and pick out the important passages. It drafted the extracted statements, the sorting of the differences and the text, including this README, and it wrote the code.
+I made this together with Claude Code (Anthropic). It helped me find and compare candidate studies and pick out the important passages. It drafted the extracted statements, the sorting of the differences and the text, including this README, and it wrote the code. It also checked the statements against the papers, with the script described above and by reading each quote in its context.
 
-I chose the direction of the project, checked the content against the papers, and reviewed the verdicts and the sorting of the differences, which I agree with. I am responsible for the result.
+I chose the direction of the project, reviewed the application, and agreed with the verdicts and the sorting of the differences. I am responsible for the result.
 
 ## Licence
 
