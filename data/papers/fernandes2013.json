@@ -1,0 +1,166 @@
+{
+  "id": "fernandes2013",
+  "citation": {
+    "authors": "Fernandes LFG, Teixeira MC, Thomaz SM",
+    "year": 2013,
+    "title": "Diversity and biomass of native macrophytes are negatively related to dominance of an invasive Poaceae in Brazilian sub-tropical streams",
+    "journal": "Acta Limnologica Brasiliensia 25(2)",
+    "doi": "10.1590/S2179-975X2013000200011",
+    "licence": "CC BY-NC",
+    "link": "https://www.scielo.br/j/alb/a/cpnCKgfRLnH64yQn6MVHvGm/?lang=en",
+    "link_kind": "web"
+  },
+  "overview": {
+    "short_name": "Fernandes 2013",
+    "setting": "Invasive grass in Brazilian streams",
+    "plain": "Do patches dominated by an invasive grass hold fewer native plants?",
+    "answer": "Yes, but the cause could run either way.",
+    "diagram": {
+      "left": "Number of native plant types",
+      "right": "Dominance of the invasive grass",
+      "arrow": "unresolved",
+      "note": "The design cannot show which one drives the other"
+    }
+  },
+  "hypothesis": [
+    {
+      "label": "Claim tested",
+      "text": "Establishment of the invasive grass goes together with less success of native water plants.",
+      "quote": "hypothesized that its establishment is negatively associated with the success of native aquatic macrophytes",
+      "page": null,
+      "location": "Introduction, last paragraph"
+    },
+    {
+      "label": "Expected pattern",
+      "text": "Patches dominated by the invader have fewer native plant types, lower diversity and less native biomass.",
+      "quote": "stands dominated by the invader have lower taxa richness, lower taxa Shannon diversity, and lower native plant biomass",
+      "page": null,
+      "location": "Introduction, last paragraph"
+    },
+    {
+      "label": "Role of biotic resistance",
+      "text": "It is one of two possible explanations for the result, not the starting hypothesis.",
+      "quote": "biotic resistance offered by native richer sites could be an alternative explanation for our results",
+      "page": null,
+      "location": "Abstract"
+    }
+  ],
+  "operationalization": [
+    {
+      "label": "Native diversity",
+      "text": "Number of native plant types and Shannon diversity in a 1 x 1 m square.",
+      "quote": "within a 1 × 1 m square, divided into 25 equal smaller squares",
+      "page": null,
+      "location": "Methods"
+    },
+    {
+      "label": "Native biomass",
+      "text": "Dry weight of plants above the water in a 0.25 x 0.25 m square.",
+      "quote": "we placed another 0.25 × 0.25 m square in the center of the large square and collected all plants located inside it",
+      "page": null,
+      "location": "Methods"
+    },
+    {
+      "label": "Invasion success",
+      "text": "A yes or no grouping: the patch is dominated by the invasive grass, or it is not.",
+      "quote": "dominance or non-dominance of U. arrecta as the grouping factor",
+      "page": null,
+      "location": "Methods"
+    },
+    {
+      "label": "Statistical test",
+      "text": "Paired t-tests comparing the two kinds of patch.",
+      "quote": "we used paired t-tests",
+      "page": null,
+      "location": "Methods"
+    }
+  ],
+  "context": [
+    {
+      "label": "Ecosystem and scale",
+      "text": "Small patches (about 2 to 20 square metres) in streams of Paraná State, Brazil.",
+      "quote": "which varied in size from approximately 2 to 20 m2",
+      "page": null,
+      "location": "Methods"
+    },
+    {
+      "label": "Sample",
+      "text": "Eight streams with one patch of each kind, 16 patches in total.",
+      "quote": "In total 16 patches",
+      "page": null,
+      "location": "Methods"
+    },
+    {
+      "label": "Study type",
+      "text": "Observational: patches were compared at one time instead of being followed through time.",
+      "quote": "when an observational, \"space-for-time\" approach, like ours, is used",
+      "page": null,
+      "location": "Discussion"
+    },
+    {
+      "label": "Not measured",
+      "text": "How many seeds or fragments of the invader reach each stream.",
+      "quote": "lack of information on propagule pressure in these streams",
+      "page": null,
+      "location": "Discussion"
+    }
+  ],
+  "evidence": [
+    {
+      "label": "Native plant types",
+      "text": "Fewer native plant types in dominated patches (t = -7.87, p < 0.001).",
+      "quote": "t = -7.87; DF = 7; p < 0.001; Figure 3A",
+      "page": null,
+      "location": "Results and Figure 3A"
+    },
+    {
+      "label": "Native biomass",
+      "text": "Less native biomass in dominated patches (t = 3.36, p = 0.01).",
+      "quote": "t = 3.36; DF = 7; p = 0.01; Figure 3B",
+      "page": null,
+      "location": "Results and Figure 3B"
+    },
+    {
+      "label": "Near-total absence",
+      "text": "Seven of the eight dominated patches had no native plants.",
+      "quote": "No native species were found in seven, out of the eight investigated sites where U. arrecta was dominant",
+      "page": null,
+      "location": "Abstract"
+    },
+    {
+      "label": "Patches without dominance",
+      "text": "Each of these patches held 3 to 5 native plant types.",
+      "quote": "Native taxa richness varied between 3 and 5 taxa in patches without dominance of U. arrecta",
+      "page": null,
+      "location": "Results"
+    },
+    {
+      "label": "The one exception",
+      "text": "One dominated patch still held two native species.",
+      "quote": "in the one dominated site where two native species were found",
+      "page": null,
+      "location": "Results"
+    },
+    {
+      "label": "Authors' conclusion",
+      "text": "The design cannot tell whether the invader harmed the natives or poor patches were easier to invade.",
+      "quote": "does not allow concluding whether an invasive species success causes negative impacts on native assemblages or is the result of lower biotic resistance",
+      "page": null,
+      "location": "Discussion"
+    }
+  ],
+  "caveats": [
+    {
+      "label": "Shannon diversity was not tested",
+      "text": "The index could not be calculated for seven of the eight dominated patches, so no test is reported for it.",
+      "quote": "This index could not be estimated in seven out of the eight dominated sites",
+      "page": null,
+      "location": "Results"
+    }
+  ],
+  "verdict": {
+    "ours": "neutral",
+    "reason": "The negative pattern is clear, but it fits both biotic resistance and harm caused by the invader. The authors say their design cannot separate the two.",
+    "hi_knowledge": "Undecided"
+  }
+}

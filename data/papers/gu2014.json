@@ -1,0 +1,166 @@
+{
+  "id": "gu2014",
+  "citation": {
+    "authors": "Gu DE, Luo D, Xu M, Ma GM, Mu XD, Luo JR, Hu YC",
+    "year": 2014,
+    "title": "Species diversity defends against the invasion of Nile tilapia (Oreochromis niloticus)",
+    "journal": "Knowledge and Management of Aquatic Ecosystems 414: 07",
+    "doi": "10.1051/kmae/2014018",
+    "licence": "CC BY-ND",
+    "link": "https://doi.org/10.1051/kmae/2014018",
+    "link_kind": "doi"
+  },
+  "overview": {
+    "short_name": "Gu 2014",
+    "setting": "Nile tilapia in South China",
+    "plain": "Once tilapia has settled in, does it do worse where there are more fish species?",
+    "answer": "Yes, both in rivers and in tanks.",
+    "diagram": {
+      "left": "Number of fish species",
+      "right": "Biomass and growth of settled tilapia",
+      "arrow": "tested",
+      "note": "Species number is set by the researchers in the tanks"
+    }
+  },
+  "hypothesis": [
+    {
+      "label": "Claim tested",
+      "text": "More diverse communities will inhibit invasive species.",
+      "quote": "The theory of biotic resistance predicts that communities with greater diversity will inhibit invasive species",
+      "page": 2,
+      "location": "Introduction"
+    },
+    {
+      "label": "Expected pattern",
+      "text": "Higher native diversity lowers the invader's biomass and growth.",
+      "quote": "exploring whether differences in native diversity influence the invader's biomass and growth will also test the theory of biotic resistance",
+      "page": 2,
+      "location": "Introduction"
+    },
+    {
+      "label": "Invasion stage",
+      "text": "After establishment. The authors say they do not study whether tilapia can establish, nor its impact on natives.",
+      "quote": "rather than how they influence tilapia's establishment or how Nile tilapia impacts native communities",
+      "page": 3,
+      "location": "Introduction"
+    }
+  ],
+  "operationalization": [
+    {
+      "label": "Diversity in the field",
+      "text": "Number of fish species caught in each survey.",
+      "quote": "species richness (species number)",
+      "page": 4,
+      "location": "Methods, Experiment 1"
+    },
+    {
+      "label": "Diversity in the tanks",
+      "text": "One to five species per tank. The one-species level is tilapia alone, so the count includes the invader.",
+      "quote": "The one-species richness level included Nile tilapia only",
+      "page": 4,
+      "location": "Methods, Experiment 2"
+    },
+    {
+      "label": "Invasion success in the field",
+      "text": "Tilapia's share of the total catch weight, and its total weight.",
+      "quote": "The weight ratio and the total weight of Nile tilapia were used as a proxy of Nile tilapia biomass",
+      "page": 4,
+      "location": "Methods, Experiment 1"
+    },
+    {
+      "label": "Invasion success in the tanks",
+      "text": "Relative growth of young tilapia over two weeks.",
+      "quote": "The relative growth ((final g - initial g)/initial g) of Nile tilapia",
+      "page": 4,
+      "location": "Methods, Experiment 2"
+    },
+    {
+      "label": "Statistical test",
+      "text": "Linear regression in the field, and ANOVA plus regression in the tanks.",
+      "quote": "linear regressions were used to determine whether species richness impacts",
+      "page": 4,
+      "location": "Methods, Experiment 1"
+    }
+  ],
+  "context": [
+    {
+      "label": "Ecosystem and scale",
+      "text": "Five river sites in Guangdong Province, South China.",
+      "quote": "our survey was carried out at five sites along the Pearl River and Jianjiang River",
+      "page": 3,
+      "location": "Methods, Experiment 1 and Figure 1"
+    },
+    {
+      "label": "Field sample",
+      "text": "16 surveys between August 2011 and October 2013.",
+      "quote": "Fish were sampled 16 times in all between August 2011 and October 2013",
+      "page": 3,
+      "location": "Methods, Experiment 1"
+    },
+    {
+      "label": "Study type",
+      "text": "A field survey combined with a controlled tank experiment.",
+      "quote": "we describe the results of a field survey and manipulative experiments",
+      "page": 3,
+      "location": "Introduction"
+    },
+    {
+      "label": "Tank conditions",
+      "text": "Seven outdoor tanks of 450 L, each holding three small systems of 150 L.",
+      "quote": "Seven mesocosms (450 L) were used in this experiment, each of which contained three small ecological systems (150 L)",
+      "page": 4,
+      "location": "Methods, Experiment 2"
+    }
+  ],
+  "evidence": [
+    {
+      "label": "Field result",
+      "text": "Tilapia's share of the catch fell as species number rose (R2 = 0.798, P < 0.001, 16 surveys).",
+      "quote": "linear regression: F = 55.14, P < 0.001, R2 = 0.798",
+      "page": 6,
+      "location": "Results and Figure 4"
+    },
+    {
+      "label": "Field result, total weight",
+      "text": "Tilapia's total catch also fell, though the fit is weaker (R2 = 0.458, P = 0.004).",
+      "quote": "F = 11.83, P = 0.004, R2 = 0.458",
+      "page": 6,
+      "location": "Results and Figure 5"
+    },
+    {
+      "label": "Tank result",
+      "text": "Tilapia grew less in tanks with more species (R2 = 0.673, P < 0.001).",
+      "quote": "regression, F = 39.02, P < 0.001, R2 = 0.673",
+      "page": 6,
+      "location": "Results and Figure 6"
+    },
+    {
+      "label": "Tank growth by species number",
+      "text": "Average relative growth fell at every step, from 1.98 with tilapia alone to 0.38 with five species.",
+      "quote": "1.98 ± 0.11, 1.02 ± 0.27, 0.89 ± 0.19, 0.64 ± 0.09 and 0.38 ± 0.05",
+      "page": 6,
+      "location": "Results and Figure 6"
+    },
+    {
+      "label": "Authors' conclusion",
+      "text": "The study supports biotic resistance.",
+      "quote": "because the biomass of Nile tilapia was reduced by the diversity of native species",
+      "page": 9,
+      "location": "Discussion"
+    }
+  ],
+  "caveats": [
+    {
+      "label": "Printed order of species numbers",
+      "text": "The text gives Meihua the most species, but Figure 3 and the reported R2 only fit if the five numbers are read in reverse order. The conclusion is unaffected.",
+      "quote": "Fish species numbers in Meihua, Huazhou, Shaoguan, Huizhou and Zhaoqing were 59, 51, 48, 32 and 25, respectively",
+      "page": 6,
+      "location": "Results, compared with Figure 3"
+    }
+  ],
+  "verdict": {
+    "ours": "supports",
+    "reason": "Both the field survey and the experiment found significant negative relationships. The support concerns how well an established invader performs, not whether it can establish.",
+    "hi_knowledge": "Supported"
+  }
+}

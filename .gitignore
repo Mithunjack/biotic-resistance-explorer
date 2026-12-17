@@ -1,7 +1,7 @@
 # Copyrighted papers and private files never belong in this repository
 *.pdf
 *.tex
-papers/
+/papers/
 .claude/
 
 # Python

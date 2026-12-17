@@ -1,0 +1,152 @@
+{
+  "id": "leprieur2008",
+  "citation": {
+    "authors": "Leprieur F, Beauchard O, Blanchet S, Oberdorff T, Brosse S",
+    "year": 2008,
+    "title": "Fish Invasions in the World's River Systems: When Natural Processes Are Blurred by Human Activities",
+    "journal": "PLoS Biology 6(2): e28",
+    "doi": "10.1371/journal.pbio.0060028",
+    "licence": "CC BY",
+    "link": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.0060028&type=printable",
+    "link_kind": "pdf"
+  },
+  "overview": {
+    "short_name": "Leprieur 2008",
+    "setting": "Fish in river basins worldwide",
+    "plain": "Do rivers with more native fish species have fewer foreign ones?",
+    "answer": "No link found. Human activity explains far more.",
+    "diagram": {
+      "left": "Number of native species",
+      "right": "Number of foreign species that settle",
+      "arrow": "tested",
+      "note": "Corrected statistically for environment and human activity"
+    }
+  },
+  "hypothesis": [
+    {
+      "label": "Claim tested",
+      "text": "Species-poor communities will host more non-native species than species-rich ones, because rich communities are highly competitive.",
+      "quote": "hypothesis predicts that species-poor communities will host more non-native species than species-rich communities, the latter being highly competitive and hence readily impede the establishment of non-native species",
+      "page": 2,
+      "location": "Introduction"
+    },
+    {
+      "label": "Expected pattern",
+      "text": "A negative relationship between native and non-native species richness.",
+      "quote": "a negative relationship is expected between native and non-native species richness",
+      "page": 2,
+      "location": "Introduction"
+    },
+    {
+      "label": "Invasion stage",
+      "text": "Resistance is said to act on establishment and spread, not on arrival.",
+      "quote": "hypotheses address only the establishment and spread stages",
+      "page": 1,
+      "location": "Introduction"
+    }
+  ],
+  "operationalization": [
+    {
+      "label": "Native diversity",
+      "text": "Number of native fish species in each river basin.",
+      "quote": "hypothesis'': number of native fish species",
+      "page": 5,
+      "location": "Materials and Methods, Databases"
+    },
+    {
+      "label": "Invasion success",
+      "text": "Number of non-native fish species established in each river basin.",
+      "quote": "the number of non-native fish established per river basin",
+      "page": 2,
+      "location": "Introduction"
+    },
+    {
+      "label": "What counts as non-native",
+      "text": "A species that was not historically in the basin and now has self-reproducing populations.",
+      "quote": "that was successfully established, i.e., self-reproducing populations",
+      "page": 5,
+      "location": "Materials and Methods, Databases"
+    },
+    {
+      "label": "Statistical test",
+      "text": "Spearman rank correlation between native richness and the non-native richness left unexplained by environment and human activity.",
+      "quote": "we performed a Spearman rank correlation test, because the model residuals were not normally distributed",
+      "page": 6,
+      "location": "Materials and Methods, Modelling method"
+    }
+  ],
+  "context": [
+    {
+      "label": "Ecosystem and scale",
+      "text": "River basins worldwide: 1,055 basins covering more than 80% of Earth's surface.",
+      "quote": "1,055 basins covering more than 80% of Earth's surface",
+      "page": 2,
+      "location": "Introduction"
+    },
+    {
+      "label": "Sample used in the test",
+      "text": "597 basins that had data for all seven variables.",
+      "quote": "a subsample of 597 basins",
+      "page": 6,
+      "location": "Materials and Methods, Modelling method"
+    },
+    {
+      "label": "Study type",
+      "text": "Observational: species lists compiled from more than 400 sources.",
+      "quote": "gathered from more than 400 bibliographic sources",
+      "page": 5,
+      "location": "Materials and Methods, Databases"
+    },
+    {
+      "label": "Factors controlled for",
+      "text": "Environmental conditions, propagule pressure (how many individuals are introduced, and how often) and habitat disturbance.",
+      "quote": "This allowed us to control for the effects of environmental conditions, propagule pressure and habitat disturbance",
+      "page": 6,
+      "location": "Materials and Methods, Modelling method"
+    }
+  ],
+  "evidence": [
+    {
+      "label": "Main result",
+      "text": "No significant relationship between native and non-native richness (rs = -0.034, p = 0.400, n = 597).",
+      "quote": "Biotic resistance hypothesis Number of native species -0.034 0.400",
+      "page": 4,
+      "location": "Table 1"
+    },
+    {
+      "label": "Compared with human activity",
+      "text": "Wealth, urban area and population density all rise together with foreign species (rs = 0.550, 0.556 and 0.306).",
+      "quote": "Gross domestic product 0.550* <0.0001 Percentage of urban area 0.556* <0.0001 Population density 0.306* <0.0001",
+      "page": 4,
+      "location": "Table 1"
+    },
+    {
+      "label": "Authors' conclusion",
+      "text": "Biotic resistance cannot explain the observed pattern of fish invasions.",
+      "quote": "because no negative relationship between native and non-native species richness was found after controlling for the effects of environmental conditions, propagule pressure, and habitat disturbance",
+      "page": 3,
+      "location": "Discussion"
+    },
+    {
+      "label": "What explains invasions instead",
+      "text": "Three human activity measures together had the largest independent effect (70%).",
+      "quote": "The human factors had together the greatest independent effect on non-native species richness (70%, Table 2)",
+      "page": 2,
+      "location": "Results and Table 2"
+    }
+  ],
+  "verdict": {
+    "ours": "contradicts",
+    "reason": "The predicted negative relationship was not found, although 597 basins is enough to detect even a weak one. The experts' rule counts this as questioning the hypothesis. It applies to whole river basins and does not show that resistance never happens locally.",
+    "hi_knowledge": "Questioned"
+  },
+  "caveats": [
+    {
+      "label": "Scale",
+      "text": "The authors note that other studies also find no biotic resistance at broad scales, so this result may not hold for small areas.",
+      "quote": "our results agree with studies on various taxa that do not report biotic resistance at broad spatial scales",
+      "page": 3,
+      "location": "Discussion"
+    }
+  ]
+}
