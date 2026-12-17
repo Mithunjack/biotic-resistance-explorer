@@ -7,7 +7,7 @@ export function verdicts(): HTMLElement {
   return h("section", { id: "verdicts" },
     h("h2", {}, "How the verdicts were decided"),
     h("p", { class: "lead" },
-      "The verdicts are based on the published rule of Jeschke et al. (2012), who are among the experts behind the Hi Knowledge network. Fernandes needs an extra step, explained below. Their labels \"questioned\" and \"undecided\" appear here as \"contradicts\" and \"neutral\"."),
+      "The verdicts are based on the published rule of Jeschke et al. (2012), who are among the experts behind the Hi Knowledge network. The network's labels \"questioned\" and \"undecided\" appear here as \"contradicts\" and \"neutral\". Fernandes needs an extra step, explained below."),
     h("div", { class: "columns verdict-columns" }, ...papers.map((paper) =>
       h("article", {},
         h("h3", {}, paper.overview.short_name),
