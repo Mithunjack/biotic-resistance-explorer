@@ -21,17 +21,22 @@ DATA = ROOT / "data"
 
 
 def normalise(text):
-    """Reduce text to letters, digits, decimal points and minus signs.
+    """Reduce text to letters, digits and the signs that change a number's meaning.
 
     PDF text has line-break hyphens, ligatures and odd quote marks, so these
-    are removed from both sides. Decimal points and minus signs stay, because
-    losing them would let a wrong number pass.
+    are removed from both sides. Decimal points, minus signs and comparison
+    signs stay, because losing them would let a wrong result pass.
     """
     text = unicodedata.normalize("NFKC", text).lower()
     text = re.sub(r"[‐-―−]", "-", text)
     text = re.sub(r"(?<![\w)])-(?=\d)", "~", text)   # minus sign, not a hyphen
     text = re.sub(r"(?<=\d)\.(?=\d)", "_", text)     # decimal point
-    return re.sub(r"[^a-z0-9~_]", "", text)
+    return re.sub(r"[^a-z0-9~_<>=≤≥≠±]", "", text)
+
+
+def restore_signs(text):
+    """Undo a font quirk in some PDFs, which store "=" as "¼" and "<" as ","."""
+    return re.sub(r"(?<=\s),\s?(?=\d)", "<", text.replace("¼", "="))
 
 
 def read_source(folder, paper_id):
@@ -39,11 +44,18 @@ def read_source(folder, paper_id):
     pdf = folder / f"{paper_id}.pdf"
     page = folder / f"{paper_id}.html"
     if pdf.exists():
-        return [normalise(p.extract_text()) for p in PdfReader(pdf).pages]
+        return [normalise(restore_signs(p.extract_text())) for p in PdfReader(pdf).pages]
     if page.exists():
         text = page.read_text(encoding="utf-8", errors="ignore")
         return [normalise(html.unescape(re.sub(r"<[^>]+>", "", text)))]
     return None
+
+
+def contains(text, quote):
+    """Find a quote, but not if it cuts a number out of a longer one."""
+    before = r"(?<![0-9_~])" if quote[0].isdigit() else ""
+    after = r"(?![0-9_])" if quote[-1].isdigit() else ""
+    return re.search(before + re.escape(quote) + after, text) is not None
 
 
 def get_facts(source):
@@ -62,7 +74,7 @@ def check_source(source, pages):
         if not quote:
             problems.append(f"{name}: quote is empty")
             continue
-        found = [n for n, text in enumerate(pages, start=1) if quote in text]
+        found = [n for n, text in enumerate(pages, start=1) if contains(text, quote)]
         if not found:
             problems.append(f"{name}: quote not found")
         elif fact["page"] is not None and fact["page"] not in found:
