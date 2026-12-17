@@ -31,6 +31,8 @@ export interface Paper extends Record<Part, Fact[]> {
   overview: {
     short_name: string;
     setting: string;
+    /** Decides which icon stands for the species. */
+    organism: "fish" | "plant";
     plain: string;
     answer: string;
     diagram: {
@@ -64,5 +66,14 @@ export interface Difference {
   values: Record<PaperId, string>;
   why: string;
   /** References such as "gu2014/context/Study type". */
+  facts: string[];
+}
+
+/** Where one result sits on the grid of invasion stage and area. */
+export interface StudyPoint {
+  paper: PaperId;
+  name: string;
+  stage: "settling" | "settled";
+  scale: "patch" | "site" | "basin";
   facts: string[];
 }

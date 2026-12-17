@@ -14,10 +14,8 @@ function chart(height: number, label: string, ...children: (SVGElement | null)[]
 
 /** Correlations with the number of foreign species, after removing other influences. */
 function leprieur(): SVGElement {
-  const { native, human } = charts.leprieur2008;
+  const { native, interval, human } = charts.leprieur2008;
   const x = (value: number) => 170 + ((value + 0.2) / 0.8) * 350;
-  // Approximate 95% interval, see scripts/reanalysis.py
-  const interval = [-0.12, 0.05];
   const ticks = [-0.2, 0, 0.2, 0.4, 0.6];
   const y = 70;
 

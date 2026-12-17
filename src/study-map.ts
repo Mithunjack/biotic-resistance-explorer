@@ -1,35 +1,24 @@
-import { papers } from "./data";
+import { papers, studyPoints } from "./data";
 import { h } from "./dom";
-import { verdictTag } from "./overview";
 import { factLink } from "./source-panel";
-import type { PaperId } from "./types";
+import type { StudyPoint } from "./types";
+import { verdictTag } from "./verdict-tag";
 
-interface Point {
-  paper: PaperId;
-  name: string;
-  stage: 0 | 1;
-  scale: 0 | 1 | 2;
-  facts: string[];
-}
-
-const stages = ["Settling in", "After settling in"];
-const scales = ["Patch or tank", "River site", "River basin"];
-
-const points: Point[] = [
-  { paper: "leprieur2008", name: "Leprieur", stage: 0, scale: 2,
-    facts: ["leprieur2008/hypothesis/Invasion stage", "leprieur2008/context/Ecosystem and scale", "leprieur2008/evidence/Main result"] },
-  { paper: "gu2014", name: "Gu, rivers", stage: 1, scale: 1,
-    facts: ["gu2014/hypothesis/Invasion stage", "gu2014/context/Ecosystem and scale", "gu2014/evidence/Field result"] },
-  { paper: "gu2014", name: "Gu, tanks", stage: 1, scale: 0,
-    facts: ["gu2014/hypothesis/Invasion stage", "gu2014/context/Tank conditions", "gu2014/evidence/Tank result"] },
-  { paper: "fernandes2013", name: "Fernandes", stage: 1, scale: 0,
-    facts: ["fernandes2013/operationalization/Invasion success", "fernandes2013/context/Ecosystem and scale", "fernandes2013/evidence/Authors' conclusion"] },
+const stages: { id: StudyPoint["stage"]; text: string }[] = [
+  { id: "settling", text: "Settling in" },
+  { id: "settled", text: "After settling in" },
+];
+/** Largest first, as the rows of the table. */
+const scales: { id: StudyPoint["scale"]; text: string }[] = [
+  { id: "basin", text: "River basin" },
+  { id: "site", text: "River site" },
+  { id: "patch", text: "Patch or tank" },
 ];
 
 export function studyMap(): HTMLElement {
   const details = h("div", { class: "map-details", "aria-live": "polite" });
 
-  const buttons = points.map((point, i) => {
+  const buttons = studyPoints.map((point, i) => {
     const paper = papers.find((p) => p.id === point.paper)!;
     return h("button", {
       type: "button", class: "point", "aria-pressed": "false",
@@ -39,18 +28,20 @@ export function studyMap(): HTMLElement {
 
   function select(selected: number) {
     buttons.forEach((button, i) => button.setAttribute("aria-pressed", String(i === selected)));
-    const point = points[selected];
+    const point = studyPoints[selected];
+    const stage = stages.find(({ id }) => id === point.stage)!;
+    const scale = scales.find(({ id }) => id === point.scale)!;
     details.replaceChildren(
       h("h3", {}, point.name),
-      h("p", {}, `${stages[point.stage]}, at the scale of a ${scales[point.scale].toLowerCase()}.`),
+      h("p", {}, `${stage.text}, at the scale of a ${scale.text.toLowerCase()}.`),
       ...point.facts.map((ref) => factLink(ref)));
   }
 
-  const rows = [2, 1, 0].map((scale) =>
+  const rows = scales.map((scale) =>
     h("tr", {},
-      h("th", { scope: "row" }, scales[scale]),
-      ...[0, 1].map((stage) => {
-        const here = points.flatMap((p, i) => (p.scale === scale && p.stage === stage ? [buttons[i]] : []));
+      h("th", { scope: "row" }, scale.text),
+      ...stages.map((stage) => {
+        const here = studyPoints.flatMap((p, i) => (p.scale === scale.id && p.stage === stage.id ? [buttons[i]] : []));
         return h("td", {}, ...(here.length ? here : [h("span", { class: "empty" }, "No study here")]));
       })));
 
@@ -62,7 +53,7 @@ export function studyMap(): HTMLElement {
       "The studies differ in the stage of invasion and in the size of the area. Select a study to see where this comes from."),
     h("div", { class: "map-layout" },
       h("table", { class: "map" },
-        h("thead", {}, h("tr", {}, h("td", {}), ...stages.map((s) => h("th", { scope: "col" }, s)))),
+        h("thead", {}, h("tr", {}, h("td", {}), ...stages.map(({ text }) => h("th", { scope: "col" }, text)))),
         h("tbody", {}, ...rows)),
       details),
     h("p", { class: "takeaway" },

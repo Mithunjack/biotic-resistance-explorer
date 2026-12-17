@@ -1,7 +1,7 @@
 import { papers, scoringRule } from "./data";
 import { h } from "./dom";
-import { verdictTag } from "./overview";
 import { factLink } from "./source-panel";
+import { verdictTag } from "./verdict-tag";
 
 export function verdicts(): HTMLElement {
   return h("section", { id: "verdicts" },

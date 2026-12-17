@@ -5,6 +5,8 @@
       "leprieur2008/evidence/Compared with human activity"
     ],
     "native": -0.034,
+    "interval": [-0.12, 0.05],
+    "basins": 597,
     "human": [
       {
         "name": "Wealth (GDP)",

@@ -13,6 +13,7 @@
   "overview": {
     "short_name": "Fernandes 2013",
     "setting": "Invasive grass in Brazilian streams",
+    "organism": "plant",
     "plain": "Do patches dominated by an invasive grass hold fewer native plants?",
     "answer": "Yes, but the cause could run either way.",
     "diagram": {

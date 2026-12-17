@@ -3,11 +3,14 @@ import fernandes from "../data/papers/fernandes2013.json";
 import gu from "../data/papers/gu2014.json";
 import leprieur from "../data/papers/leprieur2008.json";
 import ruleJson from "../data/scoring_rule.json";
-import type { Citation, Difference, Fact, Paper, ScoringRule } from "./types";
+import studyMapJson from "../data/study_map.json";
+import type { Citation, Difference, Fact, Paper, ScoringRule, StudyPoint } from "./types";
 
+// TypeScript cannot check values inside JSON files. tests/test_data.py does, before every publish.
 export const papers = [leprieur, gu, fernandes] as Paper[];
 export const scoringRule = ruleJson as ScoringRule;
 export const differences = differencesJson as Difference[];
+export const studyPoints = studyMapJson as StudyPoint[];
 
 /** A fact together with the paper it came from. */
 export interface SourcedFact {

@@ -1,0 +1,46 @@
+[
+  {
+    "paper": "leprieur2008",
+    "name": "Leprieur",
+    "stage": "settling",
+    "scale": "basin",
+    "facts": [
+      "leprieur2008/hypothesis/Invasion stage",
+      "leprieur2008/context/Ecosystem and scale",
+      "leprieur2008/evidence/Main result"
+    ]
+  },
+  {
+    "paper": "gu2014",
+    "name": "Gu, rivers",
+    "stage": "settled",
+    "scale": "site",
+    "facts": [
+      "gu2014/hypothesis/Invasion stage",
+      "gu2014/context/Ecosystem and scale",
+      "gu2014/evidence/Field result"
+    ]
+  },
+  {
+    "paper": "gu2014",
+    "name": "Gu, tanks",
+    "stage": "settled",
+    "scale": "patch",
+    "facts": [
+      "gu2014/hypothesis/Invasion stage",
+      "gu2014/context/Tank conditions",
+      "gu2014/evidence/Tank result"
+    ]
+  },
+  {
+    "paper": "fernandes2013",
+    "name": "Fernandes",
+    "stage": "settled",
+    "scale": "patch",
+    "facts": [
+      "fernandes2013/operationalization/Invasion success",
+      "fernandes2013/context/Ecosystem and scale",
+      "fernandes2013/evidence/Authors' conclusion"
+    ]
+  }
+]
