@@ -97,7 +97,7 @@ The application is in `src/`, written in TypeScript without a framework. The oth
 
 I made this together with Claude Code (Anthropic). It helped me find and compare candidate studies and pick out the important passages. It drafted the extracted statements, the sorting of the differences and the text, including this README, and it wrote the code. It also checked the statements against the papers, with the script described above and by reading each quote in its context.
 
-I chose the direction of the project, reviewed the application, and agreed with the verdicts and the sorting of the differences. I am responsible for the result.
+I chose the direction of the project and the technology, reviewed the application section by section, and asked for changes, including a full redesign. I checked the main result of each study against the paper, and I agree with the verdicts and the sorting of the differences. I am responsible for the result.
 
 ## Licence
 
